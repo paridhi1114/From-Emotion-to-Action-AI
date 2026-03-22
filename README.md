@@ -152,6 +152,58 @@ outputs/final_predictions.csv
 
 ---
 
+---
+
+## 🌐 API Demo (Bonus)
+
+In addition to the ML pipeline, I implemented a lightweight Flask API to simulate real-world usage.
+
+### Endpoint
+
+* `POST /predict`
+
+### Input (JSON)
+
+```json
+{
+  "text": "I feel very stressed and tired today",
+  "sleep_hours": 4,
+  "energy_level": 2,
+  "stress_level": 5,
+  "duration_min": 10,
+  "ambience_type": "home",
+  "time_of_day": "morning",
+  "previous_day_mood": "tired",
+  "face_emotion_hint": "sad",
+  "reflection_quality": "low"
+}
+```
+
+### Output
+
+```json
+{
+  "predicted_state": "overwhelmed",
+  "predicted_intensity": 3.8,
+  "confidence": 0.72,
+  "uncertain_flag": 0,
+  "what_to_do": "box_breathing",
+  "when_to_do": "now"
+}
+```
+
+### Demo UI
+
+A simple browser-based interface is also available:
+
+* Visit: `http://127.0.0.1:5000/demo`
+* Enter user input and get predictions instantly
+
+---
+
+This demonstrates how the system can be integrated into real applications such as wellness apps or mental health assistants.
+
+
 ## 💡 Final Note
 
 This system is designed to reflect real-world AI challenges:
