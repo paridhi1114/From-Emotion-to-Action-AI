@@ -154,7 +154,7 @@ outputs/final_predictions.csv
 
 ---
 
-## 🌐 API Demo (Bonus)
+## 🌐 API Demo 
 
 In addition to the ML pipeline, I implemented a lightweight Flask API to simulate real-world usage.
 
